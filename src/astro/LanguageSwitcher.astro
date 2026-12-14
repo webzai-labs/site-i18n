@@ -66,12 +66,8 @@ const items = locales.map((code) => {
       height="18"
       aria-hidden="true"
     >
-      <path d="m5 8 6 6"></path>
-      <path d="m4 14 6-6 2-3"></path>
-      <path d="M2 5h12"></path>
-      <path d="M7 2h1"></path>
-      <path d="m22 22-5-10-5 10"></path>
-      <path d="M14 18h6"></path>
+      <!-- Lucide languages, its six strokes in one path (fewer scoped elements, page weight). -->
+      <path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"></path>
     </svg>
     <span class="lang-switcher-current" lang={locale} dir={LOCALES[locale].dir} aria-hidden="true">
       {LOCALES[locale].shortName}

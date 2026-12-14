@@ -60,15 +60,10 @@ const items = locales.map((code) => {
 <details class="lang-switcher">
   <summary aria-label={`${label}: ${LOCALES[locale].nativeName}`} title={label}>
     <svg
-      class="lang-switcher-icon lang-switcher-globe lucide lucide-languages"
+      class="lang-switcher-icon lucide"
       viewBox="0 0 24 24"
       width="18"
       height="18"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
       aria-hidden="true"
     >
       <path d="m5 8 6 6"></path>
@@ -151,8 +146,15 @@ const items = locales.map((code) => {
   .lang-switcher[open] summary {
     background: var(--lang-switcher-hover-bg, rgba(128, 128, 128, 0.15));
   }
+  /* Lucide stroke style lives here, not on the svg (page-weight standard:
+     class="lucide", no repeated stroke attributes). */
   .lang-switcher-icon {
     flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
   .lang-switcher-current {
     font-size: 0.8125rem;

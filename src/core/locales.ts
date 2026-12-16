@@ -6,14 +6,16 @@ export interface LocaleInfo {
   code: LocaleCode;
   name: string;
   nativeName: string;
+  /** Two-letter code in the language's own script, shown on the switcher button (EN, עב, عر). */
+  shortName: string;
   dir: Direction;
 }
 
 /** The network-wide locale registry. Sites pick a subset via `I18nConfig.locales`. */
 export const LOCALES: Record<LocaleCode, LocaleInfo> = {
-  en: { code: 'en', name: 'English', nativeName: 'English', dir: 'ltr' },
-  he: { code: 'he', name: 'Hebrew', nativeName: 'עברית', dir: 'rtl' },
-  ar: { code: 'ar', name: 'Arabic', nativeName: 'العربية', dir: 'rtl' },
+  en: { code: 'en', name: 'English', nativeName: 'English', shortName: 'EN', dir: 'ltr' },
+  he: { code: 'he', name: 'Hebrew', nativeName: 'עברית', shortName: 'עב', dir: 'rtl' },
+  ar: { code: 'ar', name: 'Arabic', nativeName: 'العربية', shortName: 'عر', dir: 'rtl' },
 };
 
 export const ALL_LOCALES: readonly LocaleCode[] = ['en', 'he', 'ar'];

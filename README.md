@@ -94,7 +94,7 @@ import HreflangTags from '@webzai/site-i18n/astro/HreflangTags.astro';
 </header>
 ```
 
-The switcher is a `<details>` dropdown (globe icon, each language in its own script), keyboard/ARIA-enhanced when JS is present but fully functional without it. Theme it via CSS custom properties (`--lang-switcher-bg`, `--lang-switcher-color`, `--lang-switcher-border`, `--lang-switcher-hover-bg`, `--lang-switcher-active-color`, `--lang-switcher-radius`).
+The switcher is a `<details>` dropdown: a bordered button with the Lucide `languages` icon and the current language's two-letter code in its own script (`EN`, `עב`, `عر`), opening the list of languages by full name. Put it last in the header row (right in LTR, left in RTL). It is keyboard/ARIA-enhanced when JS is present but fully functional without it. Theme it via CSS custom properties (`--lang-switcher-bg`, `--lang-switcher-color`, `--lang-switcher-border`, `--lang-switcher-hover-bg`, `--lang-switcher-active-color`, `--lang-switcher-radius`).
 
 ## Recipe (b): static Astro on Cloudflare Pages (sparkfield style)
 
